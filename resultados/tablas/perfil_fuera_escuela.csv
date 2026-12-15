@@ -1,0 +1,22 @@
+,,n,tasa
+edad,12.0,6690.0,0.0115
+edad,13.0,6674.0,0.0143
+edad,14.0,6829.0,0.02
+edad,15.0,6669.0,0.0361
+edad,16.0,6226.0,0.0431
+edad,17.0,2927.0,0.1214
+area,rural,13927.0,0.0533
+area,urbana,22088.0,0.0261
+en_union,no,35699.0,0.0277
+en_union,si,316.0,0.6681
+lengua_materna,aimara,116.0,0.0128
+lengua_materna,amazonica,238.0,0.1026
+lengua_materna,castellano,32288.0,0.03
+lengua_materna,otra,845.0,0.2174
+lengua_materna,quechua,2528.0,0.0317
+parentesco,hijo(a),31195.0,0.028
+parentesco,jefe/conyuge,96.0,0.7178
+parentesco,nieto(a),3529.0,0.0269
+parentesco,otro pariente/no pariente,1195.0,0.1205
+sexo,hombre,18546.0,0.0345
+sexo,mujer,17469.0,0.0303
