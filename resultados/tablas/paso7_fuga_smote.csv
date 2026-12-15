@@ -1,0 +1,4 @@
+forma,F1
+SMOTE antes de validar (CV),0.8582
+SMOTE dentro del pipeline (CV),0.3403
+Prueba 2025,0.3600
