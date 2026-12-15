@@ -1,0 +1,31 @@
+variable,coef,OR
+en_union_si,2.723,15.221
+dominio_Sierra Sur,-1.475,0.229
+parentesco_nieto(a),-1.439,0.237
+edad,1.322,3.752
+anios_estudio,-1.161,0.313
+parentesco_hijo(a),-1.158,0.314
+parentesco_jefe/conyuge,0.826,2.284
+dominio_Costa Sur,-0.769,0.463
+lengua_materna_castellano,-0.665,0.514
+jefe_anios_estudio,-0.513,0.599
+dominio_Costa Norte,0.457,1.579
+lengua_materna_quechua,-0.412,0.662
+area_urbana,-0.352,0.704
+lengua_materna_amazonica,-0.349,0.705
+dominio_Sierra Centro,-0.342,0.71
+lengua_materna_aimara,-0.319,0.727
+sexo_mujer,-0.271,0.763
+dominio_Sierra Norte,0.247,1.28
+jefe_lengua_nativa_si,-0.205,0.815
+dominio_Lima Metropolitana,-0.197,0.821
+rezago,0.195,1.215
+dominio_Selva,0.19,1.209
+n_menores_6,0.165,1.179
+lengua_materna_otra,-0.112,0.894
+parentesco_otro pariente/no pariente,-0.087,0.916
+n_mayores_65,0.057,1.059
+dominio_Costa Centro,0.032,1.032
+jefe_mujer_si,-0.023,0.977
+tamano_hogar,-0.022,0.978
+jefe_edad,0.01,1.01
