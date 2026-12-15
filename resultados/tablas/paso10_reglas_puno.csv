@@ -1,0 +1,5 @@
+regla,alertas,casos_detectados,casos_totales,esperado_al_azar
+Umbral nacional (t = 0.22),5,2,12,0.1
+Top 5% de riesgo dentro de Puno,48,5,12,0.6
+Top 10% de riesgo dentro de Puno,96,5,12,1.2
+Top 20% de riesgo dentro de Puno,191,7,12,2.4
